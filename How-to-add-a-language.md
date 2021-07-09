@@ -2,7 +2,7 @@ Interested in adding a new language to the WCAG-EM Report Tool? These are the st
 
 ## Getting started
 
-- Indicate you'd like to translate, by opening an issue for translation. [@@@ link to new issue with template]
+- Indicate you'd like to translate, by opening an [issue for translation](https://github.com/w3c/wai-wcag-em-report-tool/issues/new?assignees=&labels=&template=add-translation.md&title=Add+language%3A+%5Blanguage%5D).
 - Fork this repository (See [Fork a repo](https://docs.github.com/en/get-started/quickstart/fork-a-repo)) and download the files to your file system
 - Create a new branch for your translations
 
