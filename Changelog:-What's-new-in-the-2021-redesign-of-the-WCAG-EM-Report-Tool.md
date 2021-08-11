@@ -1,8 +1,15 @@
 <a href="https://wcag-em-report-tool-2021-redesign.netlify.app/"><img src="https://user-images.githubusercontent.com/178782/114709430-d86bd700-9d2c-11eb-8508-c628ef6614d4.png" alt="" width="500" /></a>
 
-In 2021, we will launch a redesign of the WCAG EM Report Tool ([latest preview](https://wcag-em-report-tool-2021-redesign.netlify.app/)). It brings the tool in line with the most recent W3C/WAI website redesign, and is rebuilt from scratch.
+In 2021, we will launch WCAG EM Report Tool 3.0.0 ([latest preview](https://wcag-em-report-tool-2021-redesign.netlify.app/)). It brings the tool in line with the most recent W3C/WAI website redesign, and is rebuilt from scratch.
 
-On this page, you can find the differences between what's currently live and what is in the new 2021 version ([summary of changes](#changes-from-whats-currently-live), [changes per page](#changes-per-page)). 
+On this page, you can find the differences between 2.*.* and 3.0.0 ([summary of changes](#changes-from-whats-currently-live), [changes per page](#changes-per-page)). 
+
+The most obvious changes in 3.0.0 are:
+
+* simplified UI, also follows current WAI website design conventions
+* added Markdown support for observations, so that you can add code examples, images, links and more
+* improved performance
+* added progress bars per principle to see project completion at a glance
 
 ## Changes from what's currently live
 
