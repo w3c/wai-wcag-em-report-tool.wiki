@@ -11,7 +11,7 @@ The most obvious changes in version 3 are:
 * improved performance
 * added progress bars per principle to see project completion at a glance
 
-## Changes from what's currently live
+## Changes from [version 2.0.0](https://w3c.github.io/wcag-em-report-tool/)
 
 ### Visual changes
 
