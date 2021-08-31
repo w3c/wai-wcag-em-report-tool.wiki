@@ -47,9 +47,6 @@ In the above example, you would translate “Observations”, not “ASSERTION_R
 
 You'll need to add translations for WCAG 2.0 and WCAG 2.1. 
 
-@@@ where should folks get this JSON? @@@ 
-@@@ suggestion: we can add a simple scraper script they can use?
-
 ## Open your PR
 
 If you have done all the changes, add the files to git (see [git add](https://github.com/git-guides/git-add)), then commit them (see [git commit](https://github.com/git-guides/git-commit)) and push them (see [git push](https://github.com/git-guides/git-push)). Make sure to push to your fork.
