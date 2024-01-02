@@ -2,7 +2,7 @@ Interested in adding a new language to the WCAG-EM Report Tool? These are the st
 
 ## Getting started
 
-- Indicate you'd like to translate, by opening an [issue for translation](https://github.com/w3c/wai-wcag-em-report-tool/issues/new?assignees=&labels=&template=add-translation.md&title=Add+language%3A+%5Blanguage%5D).
+- Indicate you'd like to translate, by opening an [issue for translation](https://github.com/w3c/wai-translations/issues/new?assignees=&labels=initial-translation%2C+triage&projects=&template=translate-a-wai-resource.md&title=%5BLanguage%5D+%5BResource+Name%5D).
 - Fork this repository (See [Fork a repo](https://docs.github.com/en/get-started/quickstart/fork-a-repo)) and download the files to your file system
 - Create a new branch for your translations
 
@@ -17,11 +17,13 @@ Example:
 ```
 {
   "lang": "de",
-  "title": "Deutsch
+  "title": "Deutsch"
 }
 ```
 
 This tells the application this translation exists.
+
+If some terms are left untranslated (for example, if the WCAG 2.2 success criteria are not translated yet), add `"status": "draft"`
 
 ### Add UI translations
 
@@ -45,7 +47,7 @@ In the above example, you would translate “Observations”, not “ASSERTION_R
 
 ### Add WCAG translations
 
-You'll need to add translations for WCAG 2.0 and WCAG 2.1. 
+You'll need to add translations for WCAG 2.0, WCAG 2.1 and WCAG 2.2.
 
 ## Open your PR
 
