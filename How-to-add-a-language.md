@@ -47,7 +47,9 @@ In the above example, you would translate “Observations”, not “ASSERTION_R
 
 ### Add WCAG translations
 
-You'll need to add translations for WCAG 2.0, WCAG 2.1 and WCAG 2.2.
+You will need to add translations for WCAG 2.0, WCAG 2.1 and WCAG 2.2.
+
+If an [_Authorized_ WCAG Translation](https://www.w3.org/WAI/standards-guidelines/wcag/translations/) already exists for the new langage, please match the translation of any words and phrases that are in that WCAG translation.
 
 ## Open your PR
 
