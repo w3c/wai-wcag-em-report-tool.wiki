@@ -1,6 +1,6 @@
 The [v4.1.0](https://github.com/w3c/wai-wcag-em-report-tool/releases/tag/4.1.0) release updated the WCAG-EM Report Tool to use the terminology in WCAG-EM 2.0. Follow these steps to update translations accordingly.
 
-1. Before starting a translation, read the information under [Additional information](https://www.w3.org/WAI/about/translating/#additional-information). Verify that you are willing to contribute under these policies.
+1. Before starting a translation, read the information under [Additional information](https://www.w3.org/WAI/about/translating/#additional-information) on the Translate WAI Resources page. Verify that you are willing to contribute under these policies.
 
 2. Declare your intent to update the translation, by opening an [issue in the wai-translations repository](https://github.com/w3c/wai-translations/issues/new?assignees=&labels=translation-update%2C+triage&projects=&template=translate-a-wai-resource.md&title=%5BLanguage%5D+WCAG+EM+Report+Tool)
     - If you created the initial translation, you can then start updating the translation. 
