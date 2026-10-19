@@ -27,3 +27,5 @@ The [v4.1.0](https://github.com/w3c/wai-wcag-em-report-tool/releases/tag/4.1.0) 
     Note: In `PAGES/START.json`, do not directly translate the `WELCOME_MESSAGE` content added by v4.1.0. Copy-paste the value from `/en/PAGES/START.json`, then translate this version.
 
 6. Open a pull request to merge your fork branch into the `main` branch of this repository.
+
+If you need help, contact us at <group-wai-translations@w3.org>.
